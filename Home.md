@@ -36,7 +36,16 @@
 
       `dotnet --list-runtimes`
 
-6. Microsoft .NET [Hosting bundle](https://dotnet.microsoft.com/permalink/dotnetcore-current-windows-runtime-bundle-installer) version 7
+6. Microsoft .NET [Hosting bundle](https://dotnet.microsoft.com/permalink/dotnetcore-current-windows-runtime-bundle-installer) version 7.
+7. Microsoft [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) (Latest developer 64-bit edition). 
+8. Microsoft [SQL Server Management Studio](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) (SSMS) 19.
+9. [Git](https://git-scm.com/download/) version control.
+10. [Node version manager](https://github.com/coreybutler/nvm-windows/releases) (nvm) 
+    _ After installing nvm, use it to download node v14.12.1 and switch to this version._
+
+## Other Prerequisites
+  You will also need a folder with a copy of the necessary components from the DotGov engine. Ask your supervisor for a copy of the folder **DotGovServer.7.0.137** or later.
+
 
 
 
