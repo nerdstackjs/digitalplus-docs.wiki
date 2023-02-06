@@ -26,7 +26,7 @@
 
 4. Microsoft .NET SDKs: v6.0.403, v7.0.100, v7.0.101. You can check which versions are installed by typing the following command in the terminal or command line:
 
-     `dotnet --list-sdks`
+       `dotnet --list-sdks`
 
 5. Microsoft .NET Runtimes:
 * Microsoft AspNetCore v5, v6 and v7
