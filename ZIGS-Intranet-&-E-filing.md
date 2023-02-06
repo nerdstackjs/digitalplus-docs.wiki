@@ -52,3 +52,10 @@ In `C:\Workplace\ZIGS\src\Web\App_Data\Config`, open `appSettings.config` and ed
 ```
 
 _💡 Note that the line numbers in your file may differ as this is dependent on your text editor’s formatting._
+
+## 3.3. Connection String
+In `C:\Workplace\ZIGS\src\Web\App_Data\Config`, open `connectionString.config` and change the data source and user as follows:
+
+```
+<add connectionString="Data Source=SQL2016;Initial Catalog=ZambiaZIGS;User ID=sa;Password=zaq1!xsw2@;Max Pool Size=1575;" name="LocalSqlServer" providerName="System.Data.SqlClient"/>0
+```
