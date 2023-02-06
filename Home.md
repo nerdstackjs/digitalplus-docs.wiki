@@ -42,7 +42,7 @@
 9. [Git](https://git-scm.com/download/) version control.
 10. [Node version manager](https://github.com/coreybutler/nvm-windows/releases) (nvm) 
     
-    _ After installing nvm, use it to download node v14.12.1 and switch to this version._
+_ After installing nvm, use it to download node v14.12.1 and switch to this version._
 
 ## Other Prerequisites
   You will also need a folder with a copy of the necessary components from the DotGov engine. Ask your supervisor for a copy of the folder **DotGovServer.7.0.137** or later.
