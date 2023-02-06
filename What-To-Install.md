@@ -31,7 +31,7 @@ Ensure that the following tools are installed:
    * Microsoft AspNetCore v5, v6 and v7
    * Microsoft .NETCore v5, v6 and v7
 
-#### You can check which versions are installed by typing the following command in the terminal or command line:
+You can check which versions are installed by typing the following command in the terminal or command line:
 
       `dotnet --list-runtimes`
 
