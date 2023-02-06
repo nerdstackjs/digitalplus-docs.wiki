@@ -1,7 +1,7 @@
 Preliminary configurations after installing the main tools.
 
 ## 1.  Create Workplace Folder
-After ensuring that everything under [what to install]( ) is installed, create a folder in your C drive named Workplace. All paths in this documentation will be given in reference to this folder.
+After ensuring that everything under [what to install](https://github.com/nerdstackjs/digitalplus-docs/wiki/What-To-Install) is installed, create a folder in your C drive named Workplace. All paths in this documentation will be given in reference to this folder.
 
 ## 2. Configure IIS
 Ensure that your Internet Information Services (IIS) Manager is running with all extensions and features enabled. You can easily open IIS manager by first opening Run using Windows Key + R and then typing inetmgr in the text input field.
