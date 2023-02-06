@@ -4,7 +4,7 @@ This page will give you a detailed list of minimum system requirements, software
 To install and run the ZIGS system, your development environment must meet these minimum requirements:
    * Operating Systems: Windows 10 or later (64-bit), x86-64 based.
 
-      _ 💡Note: Currently, Windows 10 is recommended over Windows 11._
+    💡 Note: Currently, Windows 10 is recommended over Windows 11.
     
    * Disk Space: At least 15 GB free (does not include disk space for IDE and other tools).
    * RAM: At least 8 GB is recommended
@@ -41,7 +41,7 @@ Ensure that the following tools are installed:
 9. [Git](https://git-scm.com/download/) version control.
 10. [Node version manager](https://github.com/coreybutler/nvm-windows/releases) (nvm) 
     
-     _ 💡 After installing nvm, use it to download node v14.12.1 and switch to this version._
+      💡 After installing nvm, use it to download node v14.12.1 and switch to this version.
 
 ## Other Prerequisites
   You will also need a folder with a copy of the necessary components from the DotGov engine. Ask your supervisor for a copy of the folder **DotGovServer.7.0.137** or later.
