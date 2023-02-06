@@ -45,11 +45,8 @@ In `C:\Workplace\ZIGS\src\eFiling\apps\zam-e-filling\src\assets`, open `appsetti
 ## 3.2. ZIGS Web Config
 In `C:\Workplace\ZIGS\src\Web\App_Data\Config`, open `appSettings.config` and edit the lines under `ESERVICES` (lines 75 and 76) as follows:
 
-` 
-
-<-- ESERVICES -->
-	<add key="DgsApiUrl" value="https://eservicesapi.localtest.me"/>
-	<add key="EfilingSite" value="https://eservices.localtest.me"/>
-`
+`<-- ESERVICES -->`
+	`<add key="DgsApiUrl" value="https://eservicesapi.localtest.me"/>`
+	`<add key="EfilingSite" value="https://eservices.localtest.me"/>`
 
 _💡 Note that the line numbers in your file may differ as this is dependent on your text editor’s formatting._
