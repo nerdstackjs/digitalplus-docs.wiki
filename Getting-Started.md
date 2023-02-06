@@ -40,7 +40,7 @@ In addition, verify that all protocols are enabled for the 32bit configuration a
 
 Under `SQL Native Client 11.0 Configuration`, right-click on `Aliases` and create a new alias with the name SQL2016. Leave the port number blank, set the protocol to `TCP/IP` and type your default SQL server name in the Server field. For example, if the default SQL Server is AMARA\MSSQLSERVER01, the alias will look like this:
 
-[https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FxoqMbgTHykYtxkQrVfIM%2Fuploads%2FObc8LlD9s6odXZMCTk9P%2FSQL2016%20Alias%20Properties.png?alt=media&token=a2505888-5d99-4043-a9c9-ec8dad96cc0b](SQL2016 Alias Properties)
+![SQL2016 Alias Properties](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FxoqMbgTHykYtxkQrVfIM%2Fuploads%2FObc8LlD9s6odXZMCTk9P%2FSQL2016%20Alias%20Properties.png?alt=media&token=a2505888-5d99-4043-a9c9-ec8dad96cc0b)
 
 _💡 Note: You can find your default SQL Server name in SSMS._
 
