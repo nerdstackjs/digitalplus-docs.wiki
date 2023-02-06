@@ -44,6 +44,9 @@ Under `SQL Native Client 11.0 Configuration`, right-click on `Aliases` and creat
 
 _💡 Note: You can find your default SQL Server name in SSMS._
 
+After creating an alias, repeat the same steps under SQL Native Client 11.0 Configuration 32bit.
+
+Next, open SSMS and try connect to the SQL server using the created alias. I.e. set the server name to SQL 2016, Authentication type to SQL Server Authentication and type in the sysadmin username and password.
 
 
 
