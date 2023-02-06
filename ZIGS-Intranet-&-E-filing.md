@@ -15,6 +15,7 @@ You will need to edit several settings and configuration files.
 In `C:\Workplace\ZIGS\src\eFiling\apps\zam-e-filling\src\assets`, open `appsettings.json` and edit it as follows:
 
 `
+
 {
   "debug": false,
   "apiUrl": "https://eservicesapi.localtest.me/",
@@ -40,6 +41,7 @@ In `C:\Workplace\ZIGS\src\eFiling\apps\zam-e-filling\src\assets`, open `appsetti
   "dotGovPayment": "__dotGovPayment__",
   "stanbicUrl": "__stanbicUrl__"
 }
+
 `
 
 ## 3.2. ZIGS Web Config
