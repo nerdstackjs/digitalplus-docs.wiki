@@ -1,4 +1,4 @@
-### Preliminary configurations after installing the main tools.
+Preliminary configurations after installing the main tools.
 
 ## 1.  Create Workplace Folder
 After ensuring that everything under [what to install]( ) is installed, create a folder in your C drive named Workplace. All paths in this documentation will be given in reference to this folder.
