@@ -41,6 +41,7 @@
 8. Microsoft [SQL Server Management Studio](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms) (SSMS) 19.
 9. [Git](https://git-scm.com/download/) version control.
 10. [Node version manager](https://github.com/coreybutler/nvm-windows/releases) (nvm) 
+    
     _ After installing nvm, use it to download node v14.12.1 and switch to this version._
 
 ## Other Prerequisites
