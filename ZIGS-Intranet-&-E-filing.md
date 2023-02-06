@@ -48,7 +48,6 @@ In `C:\Workplace\ZIGS\src\Web\App_Data\Config`, open `appSettings.config` and ed
 <-- ESERVICES -->
 	<add key="DgsApiUrl" value="https://eservicesapi.localtest.me"/>
 	<add key="EfilingSite" value="https://eservices.localtest.me"/>
-
 `
 
 _💡 Note that the line numbers in your file may differ as this is dependent on your text editor’s formatting._
