@@ -13,20 +13,20 @@
 ## Tools, Software and SDKs
 #### Ensure that the following tools are installed:
 
-1. Visual studio 2022 or later with the following workloads.
+1. [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later with the following workloads.
    * ASP.NET and web development (Web & Cloud)
    * Node.js development (Web & Cloud)
    * Azure development (Web & Cloud)
    * .NET desktop development (Desktop & Mobile)
    * Data storage and processing (Other Toolsets)
      
-2. Visual studio code. Ensure that you download the system installer, not the user installer. 
+2. [Visual Studio Code.](https://code.visualstudio.com/download) Ensure that you download the system installer, not the user installer.
 
-3. Notepad++
+3. [Notepad++](https://notepad-plus-plus.org/downloads/)
 
 4. Microsoft .NET SDKs: v6.0.403, v7.0.100, v7.0.101. You can check which versions are installed by typing the following command in the terminal or command line:
 
-`dotnet --list-sdks`
+     `dotnet --list-sdks`
 
 5. Microsoft .NET Runtimes:
 * Microsoft AspNetCore v5, v6 and v7
@@ -34,7 +34,7 @@
 
 #### You can check which versions are installed by typing the following command in the terminal or command line:
 
-`dotnet --list-runtimes`
+      `dotnet --list-runtimes`
 
 6. Microsoft .NET [Hosting bundle](https://dotnet.microsoft.com/permalink/dotnetcore-current-windows-runtime-bundle-installer) version 7
 
