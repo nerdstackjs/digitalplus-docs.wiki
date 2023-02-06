@@ -12,18 +12,19 @@
 
 ## Tools, Software and SDKs
 #### Ensure that the following tools are installed:
-    1. Visual studio 2022 or later with the following workloads.
-        * ASP.NET and web development (Web & Cloud)
-        * Node.js development (Web & Cloud)
-        * Azure development (Web & Cloud)
-        * .NET desktop development (Desktop & Mobile)
-        * Data storage and processing (Other Toolsets)
+
+1. Visual studio 2022 or later with the following workloads.
+   * ASP.NET and web development (Web & Cloud)
+   * Node.js development (Web & Cloud)
+   * Azure development (Web & Cloud)
+   * .NET desktop development (Desktop & Mobile)
+   * Data storage and processing (Other Toolsets)
      
-    2. Visual studio code. Ensure that you download the system installer, not the user installer. 
+2. Visual studio code. Ensure that you download the system installer, not the user installer. 
 
-    3. Notepad++
+3. Notepad++
 
-    4. Microsoft .NET SDKs: v6.0.403, v7.0.100, v7.0.101. You can check which versions are installed by typing the following command in the terminal or command line:
+4. Microsoft .NET SDKs: v6.0.403, v7.0.100, v7.0.101. You can check which versions are installed by typing the following command in the terminal or command line:
 
 
 
