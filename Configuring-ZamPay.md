@@ -25,7 +25,7 @@ Get a copy of the baseapi package folder from your supervisor and copy it to `C:
 Open `PayService.sln` in Visual Studio and update any packages pending updates. Navigate to the directory `C:\Workplace\ZamPay\ZamPay_API\Published`. If the Published folder does not exist, create it. Else, clear its contents. Next, in Visual Studio, publish the `PayService` solution item under the following settings:
 
 ```
-Target location: `C:\Workplace\ZamPay\ZamPay_API\Published`
+Target location: C:\Workplace\ZamPay\ZamPay_API\Published
 Delete existing files: true
 Configuration: Debug
 Target Framework: net5.0
